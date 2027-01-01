@@ -25,7 +25,7 @@ jobs:
     # the whole gate on a hosted Windows runner, interface layers included
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # The parity captures read version 1 from its tag.
           fetch-depth: 0
